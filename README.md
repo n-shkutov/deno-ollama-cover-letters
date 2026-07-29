@@ -1,14 +1,14 @@
 ## Cover letter writer (PoC)
 
-Roses are red,\
-Violets are blue,\
-This bot writes cover letters,\
-So the form doesn't scare you.
+_Roses are red,_\
+_Violets are blue,_\
+_This bot writes cover letters,_\
+_So the form doesn't scare you._
 
-"Why do you want to work here?"\
-No need to fear\
-Paste in your CV,\
-And the answer will appear.
+_"Why do you want to work here?"_\
+_No need to fear_\
+_Paste in your CV,_\
+_And the answer will appear._
 
 ## The Good News / The Bad News
 

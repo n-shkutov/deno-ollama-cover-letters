@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "start": "deno run -A main.ts"
+  },
+  "imports": {
+    "@std/cli": "jsr:@std/cli@^1.0.32",
+    "ollama": "npm:ollama@^0.6.3",
+    "zod": "npm:zod@^4.4.3"
+  }
+}

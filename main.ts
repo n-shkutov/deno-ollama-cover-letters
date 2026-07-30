@@ -88,7 +88,7 @@ if (criticRespJson.problems.length) {
   const finalResp = await ollama.chat({
     model: MODEL,
     think: "low",
-    keep_alive: "10m",
+    keep_alive: 0,
     options: {
       num_ctx: NUM_CTX,
       temperature: 0.2,
@@ -105,6 +105,14 @@ if (criticRespJson.problems.length) {
 
   finalVariant = finalResp.message.content.trim();
 } else {
+  // model offloading
+  await ollama.chat({
+    model: MODEL,
+    think: "low",
+    keep_alive: 0,
+    messages: [],
+  });
+
   finalVariant = draft;
 }
 
